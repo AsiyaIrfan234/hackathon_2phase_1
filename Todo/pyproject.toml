@@ -1,0 +1,18 @@
+[project]
+name = "todo-app-mvp"
+version = "0.1.0"
+description = "The Evolution of Todo - MVP: In-Memory Python Console Todo Application"
+authors = [
+    {name = "Developer", email = "developer@example.com"}
+]
+dependencies = []
+
+[project.scripts]
+todo-app = "src.todo_app.main:main"
+
+[tool.uv]
+dev-dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

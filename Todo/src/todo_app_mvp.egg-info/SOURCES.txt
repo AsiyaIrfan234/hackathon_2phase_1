@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/todo_app/__init__.py
+src/todo_app/main.py
+src/todo_app/cli/__init__.py
+src/todo_app/cli/console_interface.py
+src/todo_app/models/__init__.py
+src/todo_app/models/task.py
+src/todo_app/services/__init__.py
+src/todo_app/services/todo_service.py
+src/todo_app_mvp.egg-info/PKG-INFO
+src/todo_app_mvp.egg-info/SOURCES.txt
+src/todo_app_mvp.egg-info/dependency_links.txt
+src/todo_app_mvp.egg-info/entry_points.txt
+src/todo_app_mvp.egg-info/top_level.txt
